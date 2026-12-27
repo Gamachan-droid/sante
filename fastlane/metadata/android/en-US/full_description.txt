@@ -1,0 +1,34 @@
+<p><b>Santé</b> brings together what your watch, scale and phone measure: sleep, heart, activity, weight and daily fitness. It reads Health Connect, and <b>your data never leaves your phone</b>: the app does not even have permission to access the Internet.</p>
+
+<p><b>Day</b></p>
+<ul>
+<li>Resting heart rate and its 7-day deviation, heart rate variability, SpO2</li>
+<li>Last night and sleep stages</li>
+<li>Steps, activity, latest weigh-in and latest workout</li>
+<li>Daily fitness and recovery indicators</li>
+</ul>
+
+<p><b>Trends</b></p>
+<ul>
+<li>Weight and body fat, sleep, resting heart rate by week, month or year</li>
+<li>VO2max, physiological age, sleep regularity</li>
+</ul>
+
+<p><b>Cross-checks</b></p>
+<ul>
+<li>Weight vs steps, sleep vs resting heart rate, weekdays vs weekends, with a one-line summary</li>
+</ul>
+
+<p><b>Workouts</b>: heart rate zones (chest strap included), progress, 90-day list.</p>
+
+<p><b>Also</b>: home screen widget, local notifications (heart rate alert, Monday summary, step reminder), habit journal, manual weigh-ins, settings backup to a file.</p>
+
+<p>Works with any source that writes to Health Connect: watches through Gadgetbridge or the maker's app, smart scales, the phone itself. A tile stays empty if none of your devices sends that data. Requires Android 14 or later.</p>
+
+<p><b>Privacy</b>: read-only access to Health Connect, nothing written, no account, no ads, no tracking.</p>
+
+<p><b>Disclaimer</b>: Santé is a wellness app. It does not diagnose anything and does not replace advice from a health professional.</p>
+
+<p>The app's interface is in French for now.</p>
+
+<p>Santé is free software, licensed under GPL-3.0.</p>

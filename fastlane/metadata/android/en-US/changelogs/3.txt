@@ -1,0 +1,1 @@
+First public release: F-Droid and Play versions, Privacy page in Settings, "a guide, not a diagnosis" disclaimer.

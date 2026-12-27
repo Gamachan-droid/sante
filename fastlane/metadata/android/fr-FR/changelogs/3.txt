@@ -1,0 +1,1 @@
+Première version publique : versions F-Droid et Play, page Confidentialité dans les Réglages, avertissement « un repère, pas un diagnostic ».

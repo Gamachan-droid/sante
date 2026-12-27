@@ -1,0 +1,1 @@
+Première version publique : tout est débloqué, page Confidentialité dans les Réglages, avertissement « un repère, pas un diagnostic ».

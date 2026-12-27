@@ -1,0 +1,32 @@
+<p><b>Santé</b> rassemble au même endroit ce que mesurent ta montre, ta balance et ton téléphone : sommeil, cœur, activité, poids et forme du jour. L'appli lit Health Connect, et <b>tes données ne quittent jamais ton téléphone</b> : elle n'a même pas la permission d'accéder à Internet.</p>
+
+<p><b>Jour</b></p>
+<ul>
+<li>FC au repos et écart sur 7 jours, variabilité cardiaque, SpO2</li>
+<li>Nuit dernière et phases de sommeil</li>
+<li>Pas, activité, dernière pesée et dernière séance</li>
+<li>Forme du jour et repères de récupération</li>
+</ul>
+
+<p><b>Tendances</b></p>
+<ul>
+<li>Poids et masse grasse, sommeil, FC au repos sur la semaine, le mois ou l'année</li>
+<li>VO2max, âge physiologique, régularité du sommeil</li>
+</ul>
+
+<p><b>Croisées</b></p>
+<ul>
+<li>Poids face aux pas, sommeil face à FC au repos, semaine face au week-end, avec une phrase de synthèse</li>
+</ul>
+
+<p><b>Séances</b> : zones cardiaques (ceinture comprise), progression, liste sur 90 jours.</p>
+
+<p><b>Et aussi</b> : widget d'écran d'accueil, notifications locales (alerte FC, bilan du lundi, rappel de pas), journal d'habitudes, pesées manuelles, sauvegarde des réglages dans un fichier.</p>
+
+<p>Fonctionne avec toute source qui écrit dans Health Connect : montres via Gadgetbridge ou l'appli du fabricant, balances connectées, téléphone. Une tuile reste vide si aucun de tes appareils n'envoie la donnée. Nécessite Android 14 ou plus.</p>
+
+<p><b>Confidentialité</b> : lecture seule de Health Connect, aucune donnée écrite, aucun compte, aucune publicité, aucun pistage.</p>
+
+<p><b>Avertissement</b> : Santé est une application de bien-être. Elle ne pose pas de diagnostic et ne remplace pas l'avis d'un professionnel de santé.</p>
+
+<p>Santé est un logiciel libre, sous licence GPL-3.0.</p>
